@@ -16,7 +16,7 @@ Made for Fly.io Hack-mas 2026.
 
 **Video post:** link coming soon
 
-The page shows my bet, my doors and my count. My records are not on it. They never went to Fly.io, Box or the language model: the same frozen code sealed and opened my weeks on my own computer. Everything on the two Sprites and in Box belongs to Pip. Pip is invented, and so is Pip's year.
+The page shows my bet, my doors and my count. My records are not on it. They never went to Fly.io, Box or the language model: the same frozen code sealed and opened my weeks on my own computer. The only records on the two Sprites and in Box are Pip's. Pip is invented, and so is Pip's year.
 
 ## How it works
 
