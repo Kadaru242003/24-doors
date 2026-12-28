@@ -1,0 +1,3 @@
+no pattern: sounded sure 393/500 | false bet survived 5/500 | any of 5 bets survived 16/500
+planted:    sounded sure 500/500 | picked the right one 499/500 | right one survived 372/500
+pass mark 1: PASS | pass mark 2: FAIL

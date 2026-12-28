@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>24 Doors</title>
+<meta name="description" content="An elf makes you prove what you believe about yourself, one door at a time.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="visitors.css">
+</head>
+<body>
+<main>
+<section class="hero" id="hero" aria-label="The bet on these doors">
+  <div class="rib collar" aria-hidden="true"></div>
+  <div class="say">
+    <h1 class="title" id="title" aria-label="24 Doors">24 Doors</h1>
+    <svg class="elf" viewBox="0 0 150 132" aria-hidden="true" focusable="false">
+      <g stroke="#2a1420" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+        <path fill="#ff5fa8" d="M37 78C22 58 9 57 2 60c4 16 17 32 37 33zM113 78c15-20 28-21 35-18-4 16-17 32-37 33z"/>
+        <path fill="#f4b98a" d="M36 66c0-16 16-24 39-24s39 8 39 24c0 32-14 56-39 56S36 98 36 66z"/>
+        <path fill="#0a7d38" d="M31 58C36 24 66 6 96 9c22 2 39 18 40 41-10-11-19-14-27-13 6 6 9 13 10 21z"/>
+        <path fill="none" stroke="#ffd21f" stroke-width="6" stroke-dasharray="1 10" d="M48 42c10-14 26-21 48-19"/>
+        <path fill="#fff6df" d="M27 55c0-7 5-10 12-10h73c7 0 11 4 11 10s-4 10-11 10H39c-7 0-12-3-12-10z"/>
+        <path fill="none" stroke="#d9c79c" stroke-width="2.5" d="M39 48v14M50 48v14M61 48v14M72 48v14M83 48v14M94 48v14M105 48v14"/>
+        <ellipse cx="58" cy="80" rx="11" ry="9" fill="#fff"/><ellipse cx="92" cy="80" rx="11" ry="9" fill="#fff"/>
+        <g class="pupils" fill="#2a1420" stroke="none"><circle cx="60" cy="83" r="4.5"/><circle cx="94" cy="83" r="4.5"/></g>
+        <path fill="#d98f5f" d="M46 80c0-8 5-11 12-11s12 3 12 11zM80 80c0-8 5-11 12-11s12 3 12 11z"/>
+        <path class="brow" fill="none" stroke-width="5" d="M82 68l21-3"/><path fill="none" stroke-width="5" d="M47 67l21 3"/>
+        <path fill="#ec6a4c" d="M75 82c8 0 12 6 11 11-1 6-6 7-11 7s-10-1-11-7c-1-5 3-11 11-11z"/>
+        <path fill="none" stroke-width="4" d="M62 109c8-3 18-3 27 1"/>
+      </g>
+      <g class="bobble" transform="translate(136 52)"></g>
+      <g fill="#f4b98a" stroke="#2a1420" stroke-width="3"><rect x="13" y="113" width="10" height="19" rx="5"/><rect x="22" y="111" width="10" height="21" rx="5"/><rect x="31" y="113" width="10" height="19" rx="5"/><rect x="109" y="113" width="10" height="19" rx="5"/><rect x="118" y="111" width="10" height="21" rx="5"/><rect x="127" y="113" width="10" height="19" rx="5"/></g>
+    </svg>
+    <div class="panel lead">
+      <p class="what">An unimpressed AI agent makes people <strong>prove</strong> what they believe about themselves.</p>
+      <p class="who"><span id="who">The bet</span> <span class="tag" id="invented" hidden></span></p>
+      <p class="belief" id="belief">Waking the elf.</p>
+      <p class="rule" id="rule"></p>
+    </div>
+  </div>
+  <div class="cal"><div class="yoke" aria-hidden="true"></div><div id="doors"></div></div>
+  <div class="act" id="act" data-now="closed">
+    <div class="readout">
+      <p class="count" id="count" hidden></p>
+      <div id="verdict" role="status" aria-live="polite" aria-atomic="true"></div>
+    </div>
+    <button class="btn big" id="open" type="button" disabled>Open the doors</button>
+    <p class="try"><a href="#now-you">Or pick a belief and test it</a></p>
+  </div>
+</section>
+
+<section class="panel" id="night" aria-label="What happened last night" hidden></section>
+
+<section class="panel voice" hidden aria-label="The elf's voice">
+  <button class="btn" id="hear" type="button" disabled aria-describedby="hear-why">Hear the elf</button>
+  <p id="hear-why">The voice is not connected yet.</p>
+</section>
+
+<section class="panel" id="log" aria-labelledby="log-h">
+  <h2 id="log-h">Every bet, dead ones too</h2>
+  <p>The elf makes bets of his own too. Each bet is written down before a door opens, and gets one try.</p>
+  <p class="left" id="left"></p>
+  <p class="key" id="key"></p>
+  <ol class="bets" id="bets" reversed></ol>
+</section>
+
+<section id="now-you"></section>
+<section id="peek"></section>
+
+<section class="panel" id="wrong" aria-labelledby="wrong-h">
+  <h2 id="wrong-h">How often is he wrong?</h2>
+  <p id="plain"></p>
+  <div id="test"></div>
+  <p><strong>So this page says "not proven" and never "false".</strong> A real habit can miss its mark.</p>
+  <p>Surviving means the pattern repeats. It does not mean one thing causes the other.</p>
+</section>
+</main>
+<div class="rib hem" aria-hidden="true"></div>
+<noscript><p class="panel">The doors need JavaScript to open.</p></noscript>
+<script src="doors.js"></script>
+<script src="visitors.js"></script>
+</body>
+</html>

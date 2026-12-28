@@ -1,0 +1,25 @@
+/* "Now you" and "Let him peek". Colours come from style.css. */
+#now-you, #peek { overflow-wrap: anywhere; }
+#now-you p, #peek p { margin: 0 0 .75rem; max-width: 38rem; }
+.v-lead { font-size: 1.125rem; }
+.v-note { font-size: .9375rem; opacity: .85; }
+.v-choices { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: .625rem; margin: 1rem 0 1.25rem; }
+.v-choice { width: 100%; min-height: 3rem; text-align: left; white-space: normal; }
+.v-picked { outline: 3px solid var(--gold); outline-offset: 2px; }
+#now-you [aria-disabled="true"], #peek [aria-disabled="true"] { opacity: .6; cursor: default; }
+#now-you :focus-visible, #peek :focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+.v-tag { display: inline-block; padding: .2rem .6rem; background: var(--gold); color: var(--ink); font-weight: 700; font-size: .875rem; }
+#now-you .v-belief { font-size: 1.25rem; font-weight: 700; }
+#now-you .v-out { scroll-margin-top: 1rem; }
+.v-doors { margin: 0 0 1rem; padding-top: .75rem; max-width: 32rem; }
+.v-doors .hole b { font-size: min(18px, 25cqi); }   /* BLANK must fit a door on a phone */
+#now-you .v-count { font-size: 1.125rem; margin-bottom: .25rem; }
+#now-you .v-verdict { font-size: clamp(2rem, 9vw, 3.25rem); line-height: 1.05; font-weight: 900; font-family: var(--display, inherit); }
+.v-yes { color: var(--green); }
+.v-no { color: var(--red); }
+#peek .v-said { margin-top: 1.25rem; }
+.v-try { margin-bottom: 1.25rem; }
+#peek .v-try p { margin-bottom: .35rem; }
+.v-words { margin: 0; padding: .75rem; background: var(--ink); color: var(--cream); font: .875rem/1.5 ui-monospace, Menlo, Consolas, monospace; white-space: pre-wrap; overflow-wrap: anywhere; }
+#peek .v-truth { font-weight: 700; }
+#peek .v-fail { padding: .75rem; background: var(--red); color: var(--cream); font-size: 1.25rem; font-weight: 800; }

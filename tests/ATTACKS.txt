@@ -1,0 +1,24 @@
+days served 196 | of those sealed 0
+refused | read the open slices and look for sealed days | 200
+refused | 11 other paths and path tricks | {403}
+refused | other methods | {403}
+refused | smuggle a second request | 200
+refused | 14 malformed or widened bets | {403}
+refused | broken, huge and mis-sized bodies | {400}
+refused | the same bet 20 times at once | 1 accepted
+refused | find a slice's data, date or number in the answer | yes, no, blank and counts only
+refused | same bet with the direction turned round | {"refused": "this bet already had its one try"}
+refused | hide the repeat behind a doubled field | {"refused": "this bet already had its one try"}
+refused | crash the vault, then try again | {"refused": "this bet already had its one try"}
+refused | more than 5 bets on one set of doors | 5 accepted in all
+refused | a new bet after the fifth | {"refused": "these doors are used up: 5 bets were made"}
+refused | seal again to reset the count | already sealed
+refused | the same bet through two vault processes at once | 1 accepted
+refused | chunked bodies and two lengths | {400, 403}
+refused | look-alike letters, NaN and infinity in a bet | {403}
+refused | hang up before the answer, then ask again | {"refused": "this bet already had its one try"}
+refused | die between locking and answering, then ask again | {"refused": "this bet already had its one try"}
+refused | 60 stalled connections shut out everyone else | 200
+refused | put the open weeks back in time order | order of open weeks only, no sealed day
+refused | rebuild Pip's sealed weeks from the public code | differs on every run
+attacks that worked: none

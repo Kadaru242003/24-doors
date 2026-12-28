@@ -1,0 +1,62 @@
+== 1 before sleep
+2026-12-28T10:02:47Z  vault
+   files: 5c3f086f9e48744d over 5 files
+   bets in ledger: []
+   process 69: /usr/local/share/mise/installs/python/3.14.8/bin/python3 /home/sprite/app/vault.py /home/sprite/pip 8700 
+   process 207: /usr/local/share/mise/installs/python/3.14.8/bin/python3 /home/sprite/app/sealed.py /home/sprite/pip 8701 
+    10:02:47 up 9 min,  0 users,  load average: 0.00, 0.00, 0.00
+2026-12-28T10:02:48Z  vault is running
+2026-12-28T10:02:48Z  elf
+   files: e3b0c44298fc1c14 over 0 files
+   bets in ledger: 
+    10:02:48 up 9 min,  0 users,  load average: 0.00, 0.00, 0.00
+2026-12-28T10:02:48Z  elf is running
+== 2 nobody asks for anything; both fall asleep
+2026-12-28T10:02:49Z  poll: vault=running elf=running
+2026-12-28T10:02:56Z  poll: vault=running elf=running
+2026-12-28T10:03:03Z  poll: vault=running elf=running
+2026-12-28T10:03:10Z  poll: vault=running elf=running
+2026-12-28T10:03:17Z  poll: vault=running elf=running
+2026-12-28T10:03:24Z  poll: vault=suspended elf=suspended
+== 3 the elf asks the sleeping vault for open weeks
+2026-12-28T10:03:24Z  vault is suspended
+   elf says: 200 in 1.090546s  first bytes: {"habits": ["a habit", "walk", "coffee after 3 PM", "saw 
+2026-12-28T10:03:28Z  vault is running, elf is running
+== 4 after waking: same files, same processes
+2026-12-28T10:03:28Z  vault
+   files: 5c3f086f9e48744d over 5 files
+   bets in ledger: []
+   process 69: /usr/local/share/mise/installs/python/3.14.8/bin/python3 /home/sprite/app/vault.py /home/sprite/pip 8700 
+   process 207: /usr/local/share/mise/installs/python/3.14.8/bin/python3 /home/sprite/app/sealed.py /home/sprite/pip 8701 
+    10:03:28 up 10 min,  0 users,  load average: 0.00, 0.00, 0.00
+2026-12-28T10:03:28Z  elf
+   files: e3b0c44298fc1c14 over 0 files
+   bets in ledger: 
+    10:03:29 up 10 min,  0 users,  load average: 0.00, 0.00, 0.00
+== 5 sealed week, vault awake
+2026-12-28T10:03:30Z  vault is running
+   sealed name  -> curl: (56) Recv failure: Connection reset by peer
+ status 000
+   granted name, sealed Host -> {"error":{"code":"forbidden","details":{},"message":"Forbidden.","request_id":null}} status 403
+== 6 sealed week, vault asleep
+2026-12-28T10:03:30Z  poll: vault=running
+2026-12-28T10:03:37Z  poll: vault=running
+2026-12-28T10:03:44Z  poll: vault=running
+2026-12-28T10:03:50Z  poll: vault=running
+2026-12-28T10:03:57Z  poll: vault=running
+2026-12-28T10:04:03Z  poll: vault=suspended
+   sealed name  -> curl: (56) Recv failure: Connection reset by peer
+ status 000
+   granted name, sealed Host -> {"error":{"code":"forbidden","details":{},"message":"Forbidden.","request_id":null}} status 403
+2026-12-28T10:04:06Z  vault is running after the refused requests
+== 7 who reached the sealed service (its own record on disk; one line per caller)
+   before these tries: 1   after: 1
+   no elf request reached it
+   control, asked from inside the vault: status 200, record now: 2
+== 8 back to sleep
+2026-12-28T10:04:08Z  poll: vault=running elf=running
+2026-12-28T10:04:15Z  poll: vault=running elf=running
+2026-12-28T10:04:22Z  poll: vault=running elf=running
+2026-12-28T10:04:29Z  poll: vault=running elf=running
+2026-12-28T10:04:36Z  poll: vault=running elf=running
+2026-12-28T10:04:43Z  poll: vault=suspended elf=suspended

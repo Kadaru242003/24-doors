@@ -1,0 +1,8 @@
+private/
+.env*
+*.csv
+.DS_Store
+__pycache__/
+.claude/
+elf/state/
+MORNING.md

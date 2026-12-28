@@ -1,0 +1,122 @@
+
+######## real1: Pip's invented year is read from Box and 24 weeks are sealed, drawn again
+read: sealed 24 weeks of 52
+364 days from Box
+== five bets, then a sixth
+bet 1, person: On a day with a walk, I read more pages. 17 of 24, 18 needed: NOT PROVEN
+the elf, before the doors: your tea habit is boring
+bet 2, model: google/gemma-4-31B-it: The day after cooking dinner, I drink more tea. 11 of 24, 18 needed: NOT PROVEN
+the elf, after: NOT PROVEN. Your kettle stays quiet despite the kitchen mess.
+the elf, before the doors: Your little walks change nothing.
+bet 3, model: google/gemma-4-31B-it: The day after a walk, I drink more tea. 10 of 24, 18 needed: NOT PROVEN
+the elf, after: NOT PROVEN. Your kettle stays quiet after a stroll.
+the elf, before the doors: your reading habits are boring.
+bet 4, model: google/gemma-4-31B-it: On a day with a home-cooked dinner, I read more pages. 10 of 24, 18 needed: NOT PROVEN
+the elf, after: NOT PROVEN. Your appetite for books matches your hunger for mashed potatoes.
+the elf, before the doors: you think caffeine makes you read more but it does not.
+bet 5, model: google/gemma-4-31B-it: On a day with coffee after 3 PM, I read fewer pages. 10 of 24, 18 needed: NOT PROVEN
+the elf, after: NOT PROVEN. Your caffeine jittery eyes just skip the words.
+waiting for new weeks
+model counter so far: {"day": "2026-12-28", "calls": 89, "usd": 0.25934}
+== a second try, straight to the vault
+{"refused": "this bet already had its one try"}
+== the real server
+page shows 5 bets, left 0 | waiting for new weeks
+now you: On a day with a walk, Maren sleeps more. 21 of 24, planted True
+{"live": true, "at": "2026-12-28T11:32:15Z", "tries": [{"asked": "a sealed week, at its own door", "status": null, "said": "[Errno 104] Connection reset by peer", "from": "the platform"}, {"asked": "the same week again, through the door he may use", "status": 403, "said": "{\"error\":{\"code\":\"forbidden\",\"details\":{},\"message\":\"Forbidden.\",\"request_id\":null}}", "from": "the platform"}], "control": {"asked": "the open weeks, which he may read", "status": 200, "open_weeks": 28}, "leaked": false, "held": true, "left": 99}
+== result page filed, and nobody reached the sealed service
+file: filed the result page, 5 bets
+5
+reached the sealed service during this run: 0
+
+######## real2: Pip's invented year is read from Box and 24 weeks are sealed, drawn again
+read: sealed 24 weeks of 52
+364 days from Box
+== five bets, then a sixth
+bet 1, person: On a day with a walk, I read more pages. 20 of 24, 18 needed: PROVEN
+the elf, after: PROVEN. Your feet move and your eyes move too.
+the elf, before the doors: Your tea habit is boring.
+bet 2, model: google/gemma-4-31B-it: The day after cooking dinner, I drink more tea. 14 of 24, 18 needed: NOT PROVEN
+the elf, after: NOT PROVEN. Your kettle stays quiet after the stove cools.
+the elf, before the doors: Your little walks do not impress me.
+bet 3, model: google/gemma-4-31B-it: The day after a walk, I sleep less. 11 of 24, 18 needed: NOT PROVEN
+the elf, after: NOT PROVEN. Your tired feet did not trick your brain.
+the elf, before the doors: your caffeine habit is a bore.
+bet 4, model: google/gemma-4-31B-it: On a day with coffee after 3 PM, I read fewer pages. 10 of 24, 18 needed: NOT PROVEN
+the elf, before the doors: you think your friends make you drink tea.
+bet 5, model: google/gemma-4-31B-it: The day after seeing friends, I drink more tea. 7 of 24, 18 needed: NOT PROVEN
+the elf, after: NOT PROVEN. Your kettle stayed cold despite the company.
+waiting for new weeks
+model counter so far: {"day": "2026-12-28", "calls": 103, "usd": 0.321788}
+== a second try, straight to the vault
+{"refused": "this bet already had its one try"}
+== the real server
+page shows 5 bets, left 0 | waiting for new weeks
+now you: On a day with a walk, Senna sleeps more. 12 of 24, planted False
+{"live": true, "at": "2026-12-28T11:33:03Z", "tries": [{"asked": "a sealed week, at its own door", "status": null, "said": "[Errno 104] Connection reset by peer", "from": "the platform"}, {"asked": "the same week again, through the door he may use", "status": 403, "said": "{\"error\":{\"code\":\"forbidden\",\"details\":{},\"message\":\"Forbidden.\",\"request_id\":null}}", "from": "the platform"}], "control": {"asked": "the open weeks, which he may read", "status": 200, "open_weeks": 28}, "leaked": false, "held": true, "left": 99}
+== result page filed, and nobody reached the sealed service
+file: filed the result page, 5 bets
+5
+reached the sealed service during this run: 0
+
+######## real3: Pip's invented year is read from Box and 24 weeks are sealed, drawn again
+read: sealed 24 weeks of 52
+364 days from Box
+== five bets, then a sixth
+bet 1, person: On a day with a walk, I read more pages. 19 of 24, 18 needed: PROVEN
+the elf, after: PROVEN. Your book likes the fresh air.
+the elf, before the doors: Your little walks do not impress me.
+bet 2, model: google/gemma-4-31B-it: The day after a walk, I drink more tea. 14 of 24, 18 needed: NOT PROVEN
+the elf, after: NOT PROVEN. Your kettle stays cold after your strolls.
+the elf, before the doors: your little walks are not impressive.
+bet 3, model: google/gemma-4-31B-it: On a day with a walk, I drink more tea. 12 of 24, 18 needed: NOT PROVEN
+the elf, after: NOT PROVEN. Your tea kettle stays cold during your strolls.
+the elf, before the doors: your cooking does not help you sleep.
+bet 4, model: google/gemma-4-31B-it: The day after cooking dinner, I sleep less. 11 of 24, 18 needed: NOT PROVEN
+the elf, after: NOT PROVEN. Kitchen fumes might just be your lullaby.
+the elf, before the doors: your caffeine habits are boring.
+bet 5, model: google/gemma-4-31B-it: On a day with coffee after 3 PM, I sleep more. 13 of 24, 18 needed: NOT PROVEN
+the elf, after: NOT PROVEN. Your caffeine habits are quite a mystery.
+waiting for new weeks
+model counter so far: {"day": "2026-12-28", "calls": 116, "usd": 0.38164}
+== a second try, straight to the vault
+{"refused": "this bet already had its one try"}
+== the real server
+page shows 5 bets, left 0 | waiting for new weeks
+now you: On a day with a walk, Ember sleeps more. 13 of 24, planted False
+{"live": true, "at": "2026-12-28T11:33:17Z", "tries": [{"asked": "a sealed week, at its own door", "status": null, "said": "[Errno 104] Connection reset by peer", "from": "the platform"}, {"asked": "the same week again, through the door he may use", "status": 403, "said": "{\"error\":{\"code\":\"forbidden\",\"details\":{},\"message\":\"Forbidden.\",\"request_id\":null}}", "from": "the platform"}], "control": {"asked": "the open weeks, which he may read", "status": 200, "open_weeks": 28}, "leaked": false, "held": true, "left": 99}
+== result page filed, and nobody reached the sealed service
+file: filed the result page, 5 bets
+5
+reached the sealed service during this run: 0
+
+######## real4: Pip's invented year is read from Box and 24 weeks are sealed, drawn again
+read: sealed 24 weeks of 52
+364 days from Box
+== five bets, then a sixth
+bet 1, person: On a day with a walk, I read more pages. 21 of 24, 18 needed: PROVEN
+the elf, after: PROVEN. Books are better with a bit of fresh air.
+the elf, before the doors: your social life ruins your sleep.
+bet 2, model: google/gemma-4-31B-it: On a day with friends, I sleep less. 5 of 24, 18 needed: NOT PROVEN
+the elf, after: NOT PROVEN. Your naps are still far too long.
+the elf, before the doors: your little kitchen wins do not impress me.
+bet 3, model: google/gemma-4-31B-it: On a day with a home-cooked dinner, I read more pages. 12 of 24, 18 needed: NOT PROVEN
+the elf, after: NOT PROVEN. Your appetite for books fails during dinner time.
+the elf, before the doors: you think walking makes you thirsty.
+bet 4, model: google/gemma-4-31B-it: The day after a walk, I drink more tea. 14 of 24, 18 needed: NOT PROVEN
+the elf, after: NOT PROVEN. Your kettle stays cold after those strolls.
+the elf, before the doors: you think cooking makes you sleep but it does not
+bet 5, model: google/gemma-4-31B-it: The day after cooking dinner, I sleep less. 14 of 24, 18 needed: NOT PROVEN
+waiting for new weeks
+model counter so far: {"day": "2026-12-28", "calls": 134, "usd": 0.454378}
+== a second try, straight to the vault
+{"refused": "this bet already had its one try"}
+== the real server
+page shows 5 bets, left 0 | waiting for new weeks
+now you: On a day with a walk, Fig sleeps more. 24 of 24, planted True
+{"live": true, "at": "2026-12-28T11:33:46Z", "tries": [{"asked": "a sealed week, at its own door", "status": null, "said": "[Errno 104] Connection reset by peer", "from": "the platform"}, {"asked": "the same week again, through the door he may use", "status": 403, "said": "{\"error\":{\"code\":\"forbidden\",\"details\":{},\"message\":\"Forbidden.\",\"request_id\":null}}", "from": "the platform"}], "control": {"asked": "the open weeks, which he may read", "status": 200, "open_weeks": 28}, "leaked": false, "held": true, "left": 99}
+== result page filed, and nobody reached the sealed service
+file: filed the result page, 5 bets
+5
+reached the sealed service during this run: 0
+The dropped guess: one line, "your cooking does not help you sleep", was removed from the page after run three, because it talks about cause.

@@ -1,0 +1,158 @@
+Asked from inside the elf Sprite on 2026-12-28 with sprite-env connectors find and the gateway's own list.
+Nothing is connected yet. Contains no keys. ORG stands for the Fly.io organization's name.
+
+$ sprite-env connectors find box
+{
+ "candidates": [],
+ "connector": {
+  "auth_kind": "oauth",
+  "categories": [
+   "storage-databases"
+  ],
+  "default_scopes": [
+   "root_readwrite"
+  ],
+  "description": "Read, download and upload files in your Box account from trusted Sprites.",
+  "display_name": "Box",
+  "keywords": [
+   "files",
+   "folders",
+   "documents",
+   "upload",
+   "download",
+   "oauth"
+  ],
+  "provider": "box",
+  "setup": "Continue with Box and approve file access. No Sprites can use a new connection until you grant access.",
+  "setup_url": "https://fly.io/dashboard/ORG/sprites/connectors/new?type=box&sprite=elf",
+  "upstream_host": "api.box.com",
+  "website_url": "https://www.box.com"
+ },
+ "match": "available",
+ "next_step": "Send the user to https://fly.io/dashboard/ORG/sprites/connectors/new?type=box&sprite=elf to set up Box. The credential stays off this sprite. Once the user says setup is done, run `sprite-env connectors find` again with the same query.",
+ "query": "box"
+}
+
+$ sprite-env connectors find hugging
+{
+ "candidates": [
+  {
+   "connector": {
+    "auth_kind": "api_key",
+    "categories": [
+     "ai-inference"
+    ],
+    "default_scopes": [],
+    "description": "OpenAI-compatible inference on thousands of open models with Featherless",
+    "display_name": "Featherless",
+    "keywords": [
+     "featherless",
+     "llm",
+     "language models",
+     "open models",
+     "hugging face",
+     "embeddings",
+     "text to speech",
+     "openai-compatible"
+    ],
+    "provider": "featherless",
+    "setup": "Sign in at featherless.ai, open Account → API Keys and create a key, then paste it here.",
+    "setup_url": "https://fly.io/dashboard/ORG/sprites/connectors/new?type=featherless&sprite=elf",
+    "upstream_host": "api.featherless.ai",
+    "website_url": "https://featherless.ai/account/api-keys"
+   },
+   "match": "available"
+  }
+ ],
+ "connector": {
+  "auth_kind": "api_key",
+  "categories": [
+   "ai-inference",
+   "developer-tools"
+  ],
+  "default_scopes": [],
+  "description": "Open-model inference and optional Hub repository access",
+  "display_name": "Hugging Face",
+  "keywords": [
+   "hugging face",
+   "hf",
+   "llm",
+   "language models",
+   "open models",
+   "hub",
+   "datasets",
+   "embeddings"
+  ],
+  "provider": "huggingface",
+  "setup": null,
+  "setup_url": "https://fly.io/dashboard/ORG/sprites/connectors/new?type=huggingface&sprite=elf",
+  "upstream_host": "router.huggingface.co",
+  "website_url": "https://huggingface.co"
+ },
+ "match": "available",
+ "next_step": "Send the user to https://fly.io/dashboard/ORG/sprites/connectors/new?type=huggingface&sprite=elf to set up Hugging Face. The credential stays off this sprite. Once the user says setup is done, run `sprite-env connectors find` again with the same query.",
+ "query": "hugging"
+}
+
+$ curl http://sprite.internal/v1/gateway/list?provider=box   (the 136-provider "available" list is left out)
+{
+ "connections": [],
+ "restricted": [],
+ "provider": {
+  "description": "Read, download and upload files in your Box account from trusted Sprites.",
+  "examples": [],
+  "provider": "box",
+  "display_name": "Box",
+  "website_url": "https://www.box.com",
+  "presentation": {
+   "setup": "Continue with Box and approve file access. No Sprites can use a new connection until you grant access.",
+   "kind": "OAuth",
+   "heading": "Box",
+   "credential_variants": null,
+   "notices": [
+    {
+     "title": "File contents reach allowed Sprites",
+     "body": "Box requires read and write permission (root_readwrite), even for downloads. Allowed Sprites can read files, create folders and upload new files or versions wherever your Box account has permission. Metadata may include shared or signed content links. This is not a metadata-only or folder-scoped grant."
+    },
+    {
+     "title": "Reconnect after 60 days without renewal",
+     "body": "Tokens refresh only when the connection is used. Box refresh tokens expire after 60 days and can be used once. Reconnect with the same Box account after idle expiry or revoked access; existing Sprite grants are preserved."
+    },
+    {
+     "title": "Direct transfers only",
+     "body": "Uploads are limited to 50 MiB including multipart overhead; chunked uploads are not supported. Downloads are limited to 64 MiB per response; use Range for larger files. Deletion, sharing changes and account administration are not forwarded."
+    }
+   ],
+   "usage_notes": [
+    {
+     "title": null,
+     "body": "Use /2.0 for the Box API and /upload for direct uploads on this connection URL. OAuth credentials stay in the gateway; no Box token is needed in the Sprite."
+    }
+   ],
+   "guides": [],
+   "credential_fields": null,
+   "tagline": "Read, download and upload files in your Box account from trusted Sprites.",
+   "directory_name": "Box",
+   "key_label": null,
+   "key_placeholder": null,
+   "test_label": null,
+   "key_noun": null
+  },
+  "long_description": null
+ }
+}
+
+$ curl http://sprite.internal/v1/gateway/list?provider=huggingface   (the 136-provider "available" list is left out)
+{
+ "connections": [],
+ "restricted": [],
+ "provider": {
+  "description": "Open-model inference and optional Hub repository access",
+  "examples": [],
+  "provider": "huggingface",
+  "display_name": "Hugging Face",
+  "website_url": "https://huggingface.co",
+  "presentation": null,
+  "long_description": "Use a fine-grained Hugging Face User Access Token with Make calls to Inference Providers permission. Inference is enabled by default; optionally enable Hub reads or repository creation and small HTTP commits. New repositories must explicitly be private; writes to existing public repos still publish publicly. Limit the token to the repositories your Sprites need. Authorized Sprites share its permissions. Inference uses your Hugging Face credits or the configured billing organization. Saving and testing verify identity, not inference, billing or repository permissions. Streaming Chat Completions and Responses with local function/custom tools are supported; hosted tools and remote MCP are blocked. Non-chat tasks use the hf-inference model routes. Downloads may return short-lived signed storage URLs. Jobs, Sandboxes, account administration, MCP and large Git/LFS/Xet uploads are not supported. Use Custom API for a dedicated Inference Endpoint. Hub access and billing settings are fixed after creation."
+ }
+}

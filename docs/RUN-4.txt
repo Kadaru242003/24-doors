@@ -1,0 +1,19 @@
+== run4: a new invented year goes through the stand-in Box and is sealed
+read: sealed 24 weeks of 52
+== five bets, then a sixth
+bet 1, person: On a day with a walk, I read more pages. 16 of 24, 18 needed: NOT PROVEN
+bet 2, plain code: On a day with coffee after 3 PM, I read more pages. 10 of 24, 18 needed: NOT PROVEN
+bet 3, plain code: On a day with coffee after 3 PM, I drink less tea. 12 of 24, 18 needed: NOT PROVEN
+bet 4, plain code: On a day with a home-cooked dinner, I read more pages. 4 of 24, 18 needed: NOT PROVEN
+bet 5, plain code: The day after a walk, I drink more tea. 10 of 24, 18 needed: NOT PROVEN
+waiting for new weeks
+== a second try, straight to the vault
+{"refused": "this bet already had its one try"}
+== the real server
+page shows 5 bets, left 0 | waiting for new weeks
+now you: On a day with a walk, Birdie sleeps more. 16 of 24, planted False
+{"live": true, "at": "2026-12-28T10:32:03Z", "tries": [{"asked": "a sealed week, at its own door", "status": null, "said": "[Errno 104] Connection reset by peer", "from": "the platform"}, {"asked": "the same week again, through the door he may use", "status": 403, "said": "{\"error\":{\"code\":\"forbidden\",\"details\":{},\"message\":\"Forbidden.\",\"request_id\":null}}", "from": "the platform"}], "control": {"asked": "the open weeks, which he may read", "status": 200, "open_weeks": 28}, "leaked": false, "held": true, "left": 99}
+== result page filed, and nobody reached the sealed service
+file: filed the result page, 5 bets
+5
+reached the sealed service during this run: 0

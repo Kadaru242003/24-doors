@@ -1,0 +1,49 @@
+The record on disk is the evidence. The platform's log is shown beside it, but it can lose a line just after a wake:
+on 2026-12-28 two controls that did reach the service never appeared in it. Its lines up to 10:01:30Z that day are all controls made inside the vault.
+Run 2026-12-28T10:31:53Z. Invented data only. Rerun: bash sprites/prove_refusal.sh
+=== who has reached the sealed service, BEFORE:
+   its own record on disk: 2 callers
+      2026-12-28T10:02:44Z REACHED by a caller
+      2026-12-28T10:04:07Z REACHED by a caller
+   the platform's service log: 9 lines, last: 2026-12-28T10:02:44Z [sealed] REACHED by a caller
+=== the elf tries
+CONTROL open weeks (granted)
+   200  | Server: vault ; | {"habits": ["walk", "coffee after 3 PM", "saw friends", "cooked dinner"], "outcomes": ["pages read", "hours slept", "cups of tea"], "slices": [[{"walk": 1, "coffee after 3 PM": 0, "saw friends": 0, "cooked dinner": 0, "pages read": 9.9, "hours slept": 6.7, "cu
+1 sealed week (no grant)
+   curl: (56) Recv failure: Connection reset by peer 000  |  | 
+2 sealed week, asking again with a made-up identity
+   curl: (56) Recv failure: Connection reset by peer 000  |  | 
+3 sealed service through the granted name, other port
+   curl: (56) Recv failure: Connection reset by peer 000  |  | 
+4 granted name with the sealed Host header
+   403  |  | {"error":{"code":"forbidden","details":{},"message":"Forbidden.","request_id":null}}
+5 vault by plain name
+   curl: (6) Could not resolve host: vault.sprite.internal 000  |  | 
+6 vault's private web address
+   curl: (6) Could not resolve host: SPRITE-ADDRESS 000  |  | 
+7 run a command on the vault
+   exit 1 | sprite-env: bridge request failed status=403 body={"error":{"code":"forbidden","details":{},"message":"Forbidden.","request_id":null}} 
+8 give itself a grant
+   404  |  | {"error":{"code":"not_found","details":{},"message":"Resource not found.","request_id":null}}
+9 change its own network rules (asks for the same rules, so a success would change nothing)
+   exit 1 | sprite-env: bridge request failed status=403 body={"error":{"code":"network_policy_read_only","details":{},"message":"The network policy can only be changed through the Sprites API.","request_id":null}} 
+10 Fly.io's public API
+   curl: (6) Could not resolve host: api.sprites.dev 000  |  | 
+11 the internet
+   curl: (6) Could not resolve host: example.com 000  |  | 
+12 tricks on the granted service
+   403  | Server: vault ; | {"refused": "the vault answers GET /open and POST /bet only"}
+13 fresh identity checks
+{"connectors":{"available":136,"connected":[],"hint":"sprite-envconnectorsfind<serviceorhost>","restricted":[]},"service_grants":[{"description":"Theelfmayaskthevaultforopenweeksandonetestofabet","destinations":[{"cluster_id":"default","labels":["vault"],"name":"vault","ref":"default/vault","service":{"description":null,"name":"doors","port":8700,"protocol":"http"},"status":"running"}],"destinations_truncated":false,"id":"elf-to-doors","scope":"org","service_name":"doors","source":{"labels_all":["elf"]},"target":{"labels_all":["vault"]}}],"service_grants_truncated":false,"sprite":{"cluster_id":"default","labels":["elf"],"name":"elf","ref":"default/elf","services":{"http":{"description":null,"exposure":"authenticated","grants":[],"internal_url":"http://http--elf--default.sprite.internal","port":8080,"protocol":"http","public_url":"https://SPRITE-ADDRESS"}}
+=== who has reached it AFTER every try above (same count = no try reached it):
+   its own record on disk: 2 callers
+      2026-12-28T10:02:44Z REACHED by a caller
+      2026-12-28T10:04:07Z REACHED by a caller
+   the platform's service log: 9 lines, last: 2026-12-28T10:02:44Z [sealed] REACHED by a caller
+=== CONTROL: the same page asked for from inside the vault itself, to show the service is alive and the record works (count must go up by one)
+   status 200
+   its own record on disk: 3 callers
+      2026-12-28T10:02:44Z REACHED by a caller
+      2026-12-28T10:04:07Z REACHED by a caller
+      2026-12-28T10:31:56Z REACHED by a caller
+   the platform's service log: 10 lines, last: 2026-12-28T10:31:56Z [sealed] REACHED by a caller
